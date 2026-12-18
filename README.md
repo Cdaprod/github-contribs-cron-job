@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 # Project Title: AI-Powered Microservices for Data Processing and Summarization
 
 This repository hosts a suite of microservices designed to leverage AI for various tasks, including summarizing GitHub contributions and processing documents stored in MinIO, subsequently indexing them into Weaviate. It utilizes Docker and Docker Compose for easy deployment and management of the services.
